@@ -1525,13 +1525,22 @@ window.CMS_CONTENT = {
         "order": 0
       },
       {
+        "year": "2025",
+        "type": "Dataset",
+        "title": "Peak EDP distribution of concrete and steel moment resisting frame buildings with varying design configurations exposed to a set of historic ground motions.",
+        "authors": "Yi, S., Taflanidis, A., Toofani Movaghar, P., and Galasso, C.",
+        "venue": "DesignSafe-CI",
+        "href": "https://doi.org/10.17603/ds2-6fe5-q803",
+        "order": 1
+      },
+      {
         "year": "2023",
         "type": "Dataset",
-        "title": "Peak EDP distribution from nonlinear time-history analysis for three story concrete moment resisting frame exposed to different stochastic ground motion models.",
+        "title": "Peak EDP distribution from nonlinear time-history analysis for a three-story concrete moment resisting frame exposed to different stochastic ground motion models.",
         "authors": "Kyprioti, A., Yi, S., and Taflanidis, A.",
         "venue": "DesignSafe-CI",
         "href": "https://doi.org/10.17603/ds2-ys6d-bp28",
-        "order": 1
+        "order": 2
       }
     ]
   },
