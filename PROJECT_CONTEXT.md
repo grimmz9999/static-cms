@@ -264,7 +264,7 @@ Current Research card preferences:
 - Four columns on desktop.
 - Card summary text uses `Source Serif 4`.
 - Keywords/applications remain `Inter`.
-- Keywords are italicized.
+- Keywords are set in roman (upright), not italic.
 - Card columns are compact: smaller text and reduced padding.
 - Card images are zoomable.
 
