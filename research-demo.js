@@ -53,6 +53,7 @@
     </div>
   `;
 
+
   const summaryCardHtml = (area, action = "button", index = 0) => {
     const content = `
       <div class="research-compact-body">
@@ -62,7 +63,6 @@
       <button class="research-compact-image zoomable-image" type="button" data-zoom-src="${esc(area.image)}" data-zoom-alt="${esc(area.imageAlt)}" aria-label="Zoom image: ${esc(area.imageAlt)}">
         <img src="${esc(area.image)}" alt="${esc(area.imageAlt)}">
       </button>
-      ${summaryMetaHtml(area)}
     `;
 
     if (action === "link") {
@@ -303,11 +303,30 @@
     });
   };
 
+  // Give every card header (title + summary) the height of the tallest one, so the images line up.
+  // Skipped when the cards stack in a single column.
+  const equalizeCardHeaders = (root) => {
+    const grid = root.querySelector(".research-compact-grid");
+    if (!grid) return;
+    const bodies = [...grid.querySelectorAll(".research-compact-body")];
+    const update = () => {
+      bodies.forEach((body) => { body.style.minHeight = ""; });
+      const columns = getComputedStyle(grid).gridTemplateColumns.split(" ").filter(Boolean).length;
+      if (columns < 2) return;
+      const tallest = Math.max(...bodies.map((body) => body.getBoundingClientRect().height));
+      bodies.forEach((body) => { body.style.minHeight = `${Math.ceil(tallest)}px`; });
+    };
+    update();
+    window.addEventListener("resize", update);
+    document.fonts?.ready.then(update);
+  };
+
   document.querySelectorAll("[data-research-demo]").forEach((root) => {
     const mode = root.dataset.researchDemo;
     if (mode === "accordion") renderAccordion(root);
     if (mode === "separate-summary") renderSeparateSummary(root);
     if (mode === "separate-page") renderSeparatePage(root);
     if (mode === "modal") renderModal(root);
+    equalizeCardHeaders(root);
   });
 }());

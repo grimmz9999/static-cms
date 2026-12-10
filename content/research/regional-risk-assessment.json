@@ -12,7 +12,7 @@
     "Global Sensitivity analysis",
     "Post-disaster impact analysis"
   ],
-  "applications": "Applications to regional hurricane (for inventory imputation) and earthquake risk/resilience assessment.",
+  "applications": "Regional hurricane (for inventory imputation) and earthquake risk/resilience assessment.",
   "image": "assets/research/regional-overview.png",
   "imageAlt": "Regional Scale Uncertainty Quantification",
   "examples": [

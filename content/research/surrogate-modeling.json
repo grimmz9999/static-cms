@@ -14,7 +14,7 @@
     "Gaussian Process (GP) model",
     "Dimension reduction"
   ],
-  "applications": "Applications to earthquake, wind, (local) fire risk analysis and calibration of model parameters.",
+  "applications": "Earthquake, wind, (local) fire risk analysis and calibration of model parameters.",
   "image": "assets/research/surrogate-overview.png",
   "imageAlt": "Gaussian Process Surrogate Modeling",
   "examples": [

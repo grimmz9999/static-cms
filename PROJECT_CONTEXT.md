@@ -254,18 +254,17 @@ Do not add the legacy overview as a fifth visible Research card.
 
 Current Research card order/structure:
 
-1. Text block: title and summary
-2. Zoomable image
-3. Keywords and applications
-4. `Learn more` button
+1. Text block: title and summary (all four cards share one header height, set by `research-demo.js`, so images line up)
+2. Zoomable image (2:1 box)
+3. `Learn more` button
+
+Keywords and applications are not shown on the cards; they appear only in the drawer.
 
 Current Research card preferences:
 
-- Four columns on desktop.
+- Two columns (2 × 2) on desktop so the wide diagrams are large enough to read; one column on phones.
 - Card summary text uses `Source Serif 4`.
-- Keywords/applications remain `Inter`.
 - Keywords are set in roman (upright), not italic.
-- Card columns are compact: smaller text and reduced padding.
 - Card images are zoomable.
 
 Current drawer preferences:

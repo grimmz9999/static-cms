@@ -130,10 +130,9 @@ window.CMS_CONTENT = {
         "tabLabel": "CEVE348 Machine Learning",
         "meta": [
           "Fall semesters",
-          "Civil & Environmental Engineering",
           "Undergraduate"
         ],
-        "description": "Machine learning (ML) technologies are transforming science and engineering. This course is intended to provide CEE students with their first exposure to scientific programming and ML. In the class, students will learn different statistical and machine learning methods and practice implementing them using Python and real-world datasets. The examples are drawn from data and applications within civil and environmental engineering, including structural, transportation, hydrology, smart materials, air and water quality, among others. The methods cover introductory supervised and unsupervised learning methods. This class will provide students with a solid foundation in data analytics and insights into how ML is driving change across the CEE landscape.",
+        "description": "Machine learning (ML) technologies are transforming science and engineering. This course is intended to provide CEE students with their first exposure to scientific programming and ML. In the class, students will learn different statistical and machine learning methods and practice implementing them using Python and real-world datasets.\n\nThe examples are drawn from data and applications within civil and environmental engineering, including structural, transportation, hydrology, smart materials, air and water quality, among others. The methods cover introductory supervised and unsupervised learning methods. This class will provide students with a solid foundation in data analytics and insights into how ML is driving change across the CEE landscape.",
         "gallery": [
           {
             "src": "assets/teaching-ml-correlated-data.jpg",
@@ -187,7 +186,6 @@ window.CMS_CONTENT = {
         "tabLabel": "CEVE456/556 Uncertainty Quantification",
         "meta": [
           "Spring semesters",
-          "Civil & Environmental Engineering",
           "Graduate / advanced undergraduate"
         ],
         "description": "This course introduces a series of computational methods in Uncertainty Quantification (UQ), a field of growing importance across various engineering domains and beyond. Focusing on numerical methods and insights, the course will cover global sensitivity analysis, multi-fidelity Monte Carlo, and probabilistic machine learning (“surrogate”) models, such as Gaussian process and polynomial chaos expansion, with advanced topics of active learning and dimensionality reduction techniques.\n\nThe students will practice the formulation and implementation of UQ analysis through homework assignments, where they will be asked to adapt the Python code samples provided by the instructor to solve the problems. They will complete a creative term project utilizing system models or datasets from their own field of interest or from a provided selection of problems related to natural hazards, structures, and infrastructure systems.",
@@ -281,7 +279,7 @@ window.CMS_CONTENT = {
         "Gaussian Process (GP) model",
         "Dimension reduction"
       ],
-      "applications": "Applications to earthquake, wind, (local) fire risk analysis and calibration of model parameters.",
+      "applications": "Earthquake, wind, (local) fire risk analysis and calibration of model parameters.",
       "image": "assets/research/surrogate-overview.png",
       "imageAlt": "Gaussian Process Surrogate Modeling",
       "examples": [
@@ -400,7 +398,7 @@ window.CMS_CONTENT = {
         "Adaptive Sampling",
         "Surrogate modeling"
       ],
-      "applications": "Applications to earthquake and (local) fire hazard for structural systems.",
+      "applications": "Earthquake and (local) fire hazard for structural systems.",
       "image": "assets/research/resilience-overview.png",
       "imageAlt": "Resilience analysis",
       "examples": [
@@ -551,7 +549,7 @@ window.CMS_CONTENT = {
         "Global Sensitivity analysis",
         "Post-disaster impact analysis"
       ],
-      "applications": "Applications to regional hurricane (for inventory imputation) and earthquake risk/resilience assessment.",
+      "applications": "Regional hurricane (for inventory imputation) and earthquake risk/resilience assessment.",
       "image": "assets/research/regional-overview.png",
       "imageAlt": "Regional Scale Uncertainty Quantification",
       "examples": [
@@ -678,7 +676,7 @@ window.CMS_CONTENT = {
         "Equivalent linearization method",
         "First passage probability"
       ],
-      "applications": "Applications to earthquake risk assessment and material corrosion.",
+      "applications": "Earthquake risk assessment and material corrosion.",
       "image": "assets/research/random-overview.png",
       "imageAlt": "Random vibrations and random fields",
       "examples": [

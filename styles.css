@@ -1043,20 +1043,20 @@ h3 {
 .teaching-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 1px;
+  gap: 6px;
   margin: 28px 0 22px;
 }
 
 .teaching-meta span {
   display: inline-flex;
-  min-height: 38px;
   align-items: center;
-  padding: 8px 12px;
-  background: var(--white);
-  border: 1px solid var(--line);
-  color: var(--rice-blue);
-  font-size: 13px;
+  padding: 2px 8px;
+  background: var(--rice-blue);
+  border: 1px solid var(--rice-blue);
+  color: var(--white);
+  font-size: 12px;
   font-weight: 800;
+  line-height: 1.4;
 }
 
 .teaching-description {
