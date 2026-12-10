@@ -141,8 +141,8 @@ window.CMS_CONTENT = {
           },
           {
             "src": "assets/teaching-ml-vehicle-classification.png",
-            "alt": "Vehicle classification using weight and width records",
-            "caption": "Vehicle classification using weight and width records"
+            "alt": "Vehicle classification using weight and distance records",
+            "caption": "Vehicle classification using weight and distance records"
           },
           {
             "src": "assets/teaching-ml-wastewater-covid.jpg",
@@ -1612,20 +1612,20 @@ window.CMS_CONTENT = {
         "Sang-ri Yi gave a ",
         {
           "text": "talk",
-          "href": "https://www.cive.uh.edu/research/seminars/beyer-distinguished-lecture-archives",
+          "href": "https://www.cive.uh.edu/sites/cive/files/seminars/2026/beyer-lecture-seminar_dr-sang-ri-yi_0.pdf",
           "strong": false
         },
-        " at the Department of Civil and Environmental Engineering at the University of Houston."
+        " (Beyer Distinguished Lecture) at the Department of Civil and Environmental Engineering at the University of Houston."
       ],
       "summaryParagraphs": [
         [
           "Sang-ri Yi gave a ",
           {
             "text": "talk",
-            "href": "https://www.cive.uh.edu/research/seminars/beyer-distinguished-lecture-archives",
+            "href": "https://www.cive.uh.edu/sites/cive/files/seminars/2026/beyer-lecture-seminar_dr-sang-ri-yi_0.pdf",
             "strong": false
           },
-          " at the Department of Civil and Environmental Engineering at the University of Houston."
+          " (Beyer Distinguished Lecture) at the Department of Civil and Environmental Engineering at the University of Houston."
         ]
       ],
       "slug": "2026-sep-2026",

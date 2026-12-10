@@ -17,8 +17,8 @@
         },
         {
           "src": "assets/teaching-ml-vehicle-classification.png",
-          "alt": "Vehicle classification using weight and width records",
-          "caption": "Vehicle classification using weight and width records"
+          "alt": "Vehicle classification using weight and distance records",
+          "caption": "Vehicle classification using weight and distance records"
         },
         {
           "src": "assets/teaching-ml-wastewater-covid.jpg",
