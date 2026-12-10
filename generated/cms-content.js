@@ -966,7 +966,7 @@ window.CMS_CONTENT = {
   "publications": {
     "publications": [
       {
-        "year": "2026",
+        "year": "2027",
         "type": "Journal",
         "title": "Surrogate modeling of wind pressure statistics of two adjacent buildings with active learning.",
         "authors": "Ding, F., Yi, S., Taflanidis, A., and Kareem, A.",
