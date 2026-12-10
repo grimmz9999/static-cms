@@ -214,23 +214,31 @@ collections:
         format: json
         fields:
           - { label: Section heading, name: heading, widget: string }
-          - { label: Course title, name: title, widget: string }
-          - { label: Metadata, name: meta, widget: list, field: { label: Item, name: item, widget: string } }
-          - { label: Description, name: description, widget: text }
-          - label: Featured image
-            name: feature
-            widget: object
-            fields:
-              - { label: Image, name: src, widget: image }
-              - { label: Alt text, name: alt, widget: string }
-              - { label: Caption, name: caption, widget: string }
-          - label: Gallery images
-            name: gallery
+          - label: Courses
+            name: courses
             widget: list
+            summary: "{{fields.title}}"
             fields:
-              - { label: Image, name: src, widget: image }
-              - { label: Alt text, name: alt, widget: string }
-              - { label: Caption, name: caption, widget: string }
+              - { label: Course title, name: title, widget: string }
+              - { label: Tab label, name: tabLabel, widget: string, required: false, hint: "Short name shown on the course tab. Leave blank to use the course title." }
+              - { label: Metadata, name: meta, widget: list, required: false, field: { label: Item, name: item, widget: string } }
+              - { label: Description, name: description, widget: text }
+              - label: Featured image
+                name: feature
+                widget: object
+                required: false
+                fields:
+                  - { label: Image, name: src, widget: image }
+                  - { label: Alt text, name: alt, widget: string }
+                  - { label: Caption, name: caption, widget: string }
+              - label: Gallery images
+                name: gallery
+                widget: list
+                required: false
+                fields:
+                  - { label: Image, name: src, widget: image }
+                  - { label: Alt text, name: alt, widget: string }
+                  - { label: Caption, name: caption, widget: string }
   - name: news
     label: News
     folder: content/news

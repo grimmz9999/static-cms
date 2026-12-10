@@ -89,7 +89,7 @@ Current content files / folders:
 
 - `content/site.json`: metadata, brand, navigation, hero, research heading/intro, team heading, footer.
 - `content/bio.json`: Biography section, portrait, profile links, education.
-- `content/teaching.json`: Teaching section text, course metadata, feature image, gallery.
+- `content/teaching.json`: Teaching section heading and a `courses` list; each course has a title, metadata, description, feature image, and gallery.
 - `content/contact.json`: Contact Us section and prospective student/open-position guidance.
 - `content/research/*.json`: four visible research cards/drawers only.
 - `content/hidden-drawers/legacy-overview.json`: hidden drawer opened from the hero `Learn more` link.
@@ -300,18 +300,16 @@ Source page:
 
 - https://uncertainty.blogs.rice.edu/teaching/
 
-Teaching content centers on:
+Teaching shows one tab per course (same tab style as Publications), in the order of the `courses` list; each course's optional `tabLabel` is the short tab name:
 
-- `CEVE456/556 Uncertainty Quantification`
-- Fall semesters
-- Civil & Environmental Engineering
-- Graduate / advanced undergraduate
+- `CEVE348 Machine Learning for Civil and Environmental Engineers` (undergraduate); gallery figures follow the ISLP textbook chapter order, with the hurricane damage-assessment example last
+- `CEVE456/556 Uncertainty Quantification` (graduate / advanced undergraduate)
 
 Teaching section should feel like an academic course feature, not a syllabus card.
 
-It uses:
+Each course uses:
 
-- Featured image
+- Optional featured image (shown whole, not cropped); currently none, so the course text spans the full width
 - Compact teaching image strip/grid
 - Serif course description paragraph
 - `View course page` link

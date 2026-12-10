@@ -124,43 +124,105 @@ window.CMS_CONTENT = {
   },
   "teaching": {
     "heading": "Teaching",
-    "title": "CEVE456/556 Uncertainty Quantification",
-    "meta": [
-      "Spring semesters",
-      "Civil & Environmental Engineering",
-      "Graduate / advanced undergraduate"
-    ],
-    "description": "This course introduces computational methods in uncertainty quantification for civil, environmental, and other engineering fields, including global sensitivity analysis, multi-fidelity Monte Carlo, Gaussian process and polynomial chaos surrogate models, active learning, and dimensionality reduction.",
-    "feature": {
-      "src": "assets/teaching-response-surface.png",
-      "alt": "Response surface and sample projection",
-      "caption": "Response surface and sample projection"
-    },
-    "gallery": [
+    "courses": [
       {
-        "src": "assets/teaching-pce.png",
-        "alt": "Epistemic uncertainty in surrogate modeling",
-        "caption": "Epistemic uncertainty in surrogate modeling"
+        "title": "CEVE348 Machine Learning for Civil and Environmental Engineers",
+        "tabLabel": "CEVE348 Machine Learning",
+        "meta": [
+          "Fall semesters",
+          "Civil & Environmental Engineering",
+          "Undergraduate"
+        ],
+        "description": "Machine learning (ML) technologies are transforming science and engineering. This course is intended to provide CEE students with their first exposure to scientific programming and ML. In the class, students will learn different statistical and machine learning methods and practice implementing them using Python and real-world datasets. The examples are drawn from data and applications within civil and environmental engineering, including structural, transportation, hydrology, smart materials, air and water quality, among others. The methods cover introductory supervised and unsupervised learning methods. This class will provide students with a solid foundation in data analytics and insights into how ML is driving change across the CEE landscape.",
+        "gallery": [
+          {
+            "src": "assets/teaching-ml-correlated-data.jpg",
+            "alt": "Correlated data can give overconfidence",
+            "caption": "Correlated data can give overconfidence"
+          },
+          {
+            "src": "assets/teaching-ml-vehicle-classification.png",
+            "alt": "Vehicle classification using weight and width records",
+            "caption": "Vehicle classification using weight and width records"
+          },
+          {
+            "src": "assets/teaching-ml-wastewater-covid.jpg",
+            "alt": "Predicting COVID-19 cases from wastewater signal and its bootstrap uncertainty",
+            "caption": "Predicting COVID-19 cases from wastewater signal and its bootstrap uncertainty"
+          },
+          {
+            "src": "assets/teaching-ml-splines.png",
+            "alt": "Nonlinear predictions using different splines",
+            "caption": "Nonlinear predictions using different splines"
+          },
+          {
+            "src": "assets/teaching-ml-gam.jpg",
+            "alt": "Generalized additive models do not capture the interaction between predictors",
+            "caption": "Generalized additive models do not capture the interaction between predictors"
+          },
+          {
+            "src": "assets/teaching-ml-concrete-strength.png",
+            "alt": "Boosting prediction of concrete compressive strength using cement and curing age",
+            "caption": "Boosting prediction of concrete compressive strength using cement and curing age"
+          },
+          {
+            "src": "assets/teaching-ml-land-use-cnn.jpg",
+            "alt": "Automatically labeling land use from satellite image data using convolutional neural networks",
+            "caption": "Automatically labeling land use from satellite image data using convolutional neural networks"
+          },
+          {
+            "src": "assets/teaching-ml-pca-hazard-loss.png",
+            "alt": "Principal component analysis used to visualize annual loss due to natural hazards for each U.S. state",
+            "caption": "Principal component analysis used to visualize annual loss due to natural hazards for each U.S. state"
+          },
+          {
+            "src": "assets/teaching-ml-damage-assessment.jpg",
+            "alt": "Machine learning for rapid damage assessment",
+            "caption": "Machine learning for rapid damage assessment"
+          }
+        ]
       },
       {
-        "src": "assets/teaching-lhs.png",
-        "alt": "Latin hypercube sampling",
-        "caption": "Latin hypercube sampling"
-      },
-      {
-        "src": "assets/teaching-adaptive-design.png",
-        "alt": "Adaptive design",
-        "caption": "Adaptive design"
-      },
-      {
-        "src": "assets/teaching-mfmc.png",
-        "alt": "Optimal budget allocation for Multi-fidelity Monte Carlo",
-        "caption": "Optimal budget allocation for Multi-fidelity Monte Carlo"
-      },
-      {
-        "src": "assets/teaching-gp-fitting.png",
-        "alt": "Gaussian process fitting",
-        "caption": "Gaussian process fitting"
+        "title": "CEVE456/556 Uncertainty Quantification",
+        "tabLabel": "CEVE456/556 Uncertainty Quantification",
+        "meta": [
+          "Spring semesters",
+          "Civil & Environmental Engineering",
+          "Graduate / advanced undergraduate"
+        ],
+        "description": "This course introduces a series of computational methods in Uncertainty Quantification (UQ), a field of growing importance across various engineering domains and beyond. Focusing on numerical methods and insights, the course will cover global sensitivity analysis, multi-fidelity Monte Carlo, and probabilistic machine learning (“surrogate”) models, such as Gaussian process and polynomial chaos expansion, with advanced topics of active learning and dimensionality reduction techniques.\n\nThe students will practice the formulation and implementation of UQ analysis through homework assignments, where they will be asked to adapt the Python code samples provided by the instructor to solve the problems. They will complete a creative term project utilizing system models or datasets from their own field of interest or from a provided selection of problems related to natural hazards, structures, and infrastructure systems.",
+        "gallery": [
+          {
+            "src": "assets/teaching-response-surface.png",
+            "alt": "Response surface and sample projection",
+            "caption": "Response surface and sample projection"
+          },
+          {
+            "src": "assets/teaching-pce.png",
+            "alt": "Epistemic uncertainty in surrogate modeling",
+            "caption": "Epistemic uncertainty in surrogate modeling"
+          },
+          {
+            "src": "assets/teaching-lhs.png",
+            "alt": "Latin hypercube sampling",
+            "caption": "Latin hypercube sampling"
+          },
+          {
+            "src": "assets/teaching-adaptive-design.png",
+            "alt": "Adaptive design",
+            "caption": "Adaptive design"
+          },
+          {
+            "src": "assets/teaching-mfmc.png",
+            "alt": "Optimal budget allocation for Multi-fidelity Monte Carlo",
+            "caption": "Optimal budget allocation for Multi-fidelity Monte Carlo"
+          },
+          {
+            "src": "assets/teaching-gp-fitting.png",
+            "alt": "Gaussian process fitting",
+            "caption": "Gaussian process fitting"
+          }
+        ]
       }
     ]
   },

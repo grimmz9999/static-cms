@@ -321,6 +321,48 @@ if (siteLightbox) {
   });
 }
 
+const teachingTabs = document.querySelector("[data-teaching-tabs]");
+const teachingTabButtons = [...document.querySelectorAll("[data-teaching-tab]")];
+const teachingUnderline = document.querySelector("[data-teaching-underline]");
+
+const moveTeachingUnderline = (button) => {
+  if (!teachingTabs || !teachingUnderline || !button) return;
+  teachingUnderline.style.width = `${button.offsetWidth}px`;
+  teachingUnderline.style.transform = `translateX(${button.offsetLeft}px)`;
+};
+
+const setTeachingCourse = (activeButton) => {
+  teachingTabButtons.forEach((button) => {
+    const isActive = button === activeButton;
+    button.classList.toggle("is-active", isActive);
+    button.setAttribute("aria-selected", String(isActive));
+    button.tabIndex = isActive ? 0 : -1;
+    const panel = document.getElementById(button.getAttribute("aria-controls"));
+    if (panel) panel.hidden = !isActive;
+  });
+  moveTeachingUnderline(activeButton);
+  // Carousels in a newly shown panel measure their size again.
+  window.dispatchEvent(new Event("resize"));
+};
+
+if (teachingTabs && teachingTabButtons.length) {
+  teachingTabButtons.forEach((button, index) => {
+    button.addEventListener("click", () => setTeachingCourse(button));
+    button.addEventListener("keydown", (event) => {
+      if (!["ArrowLeft", "ArrowRight"].includes(event.key)) return;
+      event.preventDefault();
+      const direction = event.key === "ArrowRight" ? 1 : -1;
+      const nextButton = teachingTabButtons[(index + direction + teachingTabButtons.length) % teachingTabButtons.length];
+      nextButton.focus();
+      setTeachingCourse(nextButton);
+    });
+  });
+  moveTeachingUnderline(teachingTabButtons.find((button) => button.classList.contains("is-active")) || teachingTabButtons[0]);
+  const realignTeachingUnderline = () => moveTeachingUnderline(teachingTabButtons.find((button) => button.classList.contains("is-active")));
+  window.addEventListener("resize", realignTeachingUnderline);
+  document.fonts?.ready.then(realignTeachingUnderline);
+}
+
 document.querySelectorAll("[data-teaching-carousel]").forEach((carousel) => {
   const gallery = carousel.querySelector("[data-teaching-gallery]");
   const previousButton = carousel.querySelector("[data-teaching-carousel-prev]");
