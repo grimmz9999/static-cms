@@ -918,10 +918,10 @@ window.CMS_CONTENT = {
         "Dec 2025 - May 2026, From [Seoul National University](https://systemreliability.wordpress.com/)",
         "Real-time input-state estimation for hysteretic systems and adaptive covariance selection"
       ],
-      "name": "Teaha Kim",
+      "name": "Taeha Kim",
       "order": 1,
-      "photo": "assets/team-teaha-kim.png",
-      "photoAlt": "Teaha Kim",
+      "photo": "assets/team-taeha-kim.png",
+      "photoAlt": "Taeha Kim",
       "links": [],
       "group": "alumni"
     },
